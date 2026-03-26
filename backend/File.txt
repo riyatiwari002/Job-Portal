@@ -1,0 +1,188 @@
+🚀 PROJECT NAME
+
+👉 “HireHub – Full Stack Job Portal (MERN)”
+
+🧠 1. USER ROLES (Very Important)
+👤 1. Job Seeker
+Register/Login
+Profile create
+Resume upload
+Apply jobs
+Track applications
+🧑‍💼 2. Recruiter
+Company profile
+Post jobs
+View applicants
+Shortlist / reject
+🛠️ 3. Admin
+Manage users
+Manage jobs
+Reports & analytics
+🔐 2. AUTHENTICATION & SECURITY
+JWT आधारित login/signup
+Password hashing (bcrypt)
+Role-based access control (RBAC)
+Email verification (OTP)
+Forgot password (reset link)
+Protected routes (frontend + backend)
+👤 3. USER (JOB SEEKER) FEATURES
+📄 Profile Management
+Name, email, phone
+Skills (multiple)
+Education
+Experience
+Profile photo
+Resume upload (PDF)
+🔍 Job Search
+Search by keyword (React, Java, etc.)
+Filter:
+Location
+Salary
+Experience
+Job type (Full-time/Internship)
+📌 Apply Job
+One-click apply
+Resume attach
+Cover letter (optional)
+📊 Application Tracking
+Applied jobs list
+Status:
+Applied
+Shortlisted
+Rejected
+🧑‍💼 4. RECRUITER FEATURES
+🏢 Company Profile
+Company name
+Description
+Website
+Logo upload
+📢 Job Posting
+Job title
+Description
+Required skills
+Salary range
+Location
+Experience required
+📥 Applicant Management
+View applicants
+Download resume
+Change status:
+Shortlist
+Reject
+Search applicants
+🛠️ 5. ADMIN PANEL (ADVANCED 💥)
+View all users
+Block/unblock users
+Delete fake jobs
+Dashboard analytics:
+Total users
+Total jobs
+Applications count
+Reports
+📡 6. REAL-TIME FEATURES (Game Changer 🔥)
+
+👉 Chat app nahi banana, but notifications real-time honi chahiye
+
+🔔 Real-time Notifications (Socket.IO)
+New job posted
+Application status update
+Recruiter message
+📢 Example:
+“You got shortlisted 🎉”
+“New job matching your profile”
+💳 7. PAYMENT (OPTIONAL BUT POWERFUL)
+Recruiter pays to post premium job
+Razorpay integration
+Subscription model
+☁️ 8. FILE UPLOAD SYSTEM
+Resume upload → Cloudinary / AWS S3
+Profile image upload
+📊 9. DASHBOARD (Frontend Strong Point)
+Job Seeker Dashboard:
+Applied jobs
+Saved jobs
+Profile strength %
+Recruiter Dashboard:
+Jobs posted
+Applications count
+Hiring stats
+🧠 10. DATABASE DESIGN (MongoDB)
+Collections:
+users
+jobs
+applications
+companies
+notifications
+⚙️ 11. BACKEND APIs (Must have)
+Auth APIs:
+register
+login
+logout
+Job APIs:
+create job
+update job
+delete job
+get all jobs
+Application APIs:
+apply job
+get applications
+update status
+🎨 12. FRONTEND (UI/UX)
+Clean dashboard UI
+Responsive design
+Loading spinner
+Toast notifications
+🌍 13. DEPLOYMENT (MANDATORY)
+Frontend → Vercel
+Backend → Render
+MongoDB → Atlas
+
+👉 Live link hona must hai
+
+🧪 14. TESTING
+Postman for APIs
+Error handling
+Edge cases
+🤖 15. AI USE (SMART WAY)
+
+Tu AI se ye kar:
+
+Schema generate
+API logic
+UI components
+Debug errors
+
+👉 BUT:
+Code samajh ke likhna (interview me puchenge)
+
+💥 16. EXTRA ADVANCED FEATURES (Top 1% Project)
+
+👉 Ye add karegi to direct shortlist 🔥
+
+Save job feature ❤️
+Email notifications 📧
+AI Resume screening 🤖
+Job recommendation system
+Dark mode 🌙
+Pagination + infinite scroll
+Search optimization (debounce)
+🏆 FINAL OUTPUT (IMPORTANT)
+
+👉 Tera project me hona chahiye:
+
+Live URL
+GitHub repo
+Proper README
+Screenshots
+🎯 RESUME LINE (Copy This)
+
+👉 “Developed a full-stack Job Portal using MERN with role-based authentication, job posting, application tracking, and real-time notifications.”
+
+🔥 Reality Check
+
+👉 Agar tu:
+
+Sirf CRUD karegi → average
+👉 Agar tu:
+Real-time + dashboard + role system karegi
+→ Top 5% fresher 🔥
